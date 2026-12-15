@@ -1,0 +1,6 @@
+.env
+.git
+.gitignore
+*.pem
+Dockerfile
+.dockerignore
