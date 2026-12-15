@@ -22,7 +22,7 @@ func initDB() *sql.DB {
 	err := godotenv.Load("./.env")
 
 	if err != nil {
-		log.Fatalf("fail: godotenv.Load(), %v\n", err)
+		log.Println(".env not found, using environment variables")
 	}
 
 	mysqlUser := os.Getenv("MYSQLUSER")
